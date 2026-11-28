@@ -28,7 +28,6 @@ export const en: Messages = {
 		language: 'Language'
 	},
 	epochs: {
-		scroll: 'Scroll',
 		stages: [
 			{ year: '−10 000', label: 'Field', text: 'Work is done by hand.' },
 			{ year: '1800', label: 'Factory', text: 'Machines take over the muscle.' },

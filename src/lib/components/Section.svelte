@@ -1,8 +1,7 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import { reveal } from '#lib/reveal.ts';
 
-	// A numbered page section: rule on top, small label, big headline, content.
+	// A numbered page section: hairline on top, small label, big silver headline, content.
 	let {
 		id,
 		number,
@@ -12,12 +11,13 @@
 	}: { id: string; number: string; label: string; title: string; children: Snippet } = $props();
 </script>
 
-<section {id} class="border-t-2 border-black py-20 md:py-28">
-	<div class="page">
-		<div use:reveal>
+<section {id}>
+	<div class="hairline"></div>
+	<div class="page py-28 md:py-44">
+		<header class="rise mx-auto mb-16 max-w-4xl text-center md:mb-24">
 			<p class="label mb-6">{number} — {label}</p>
-			<h2 class="heading mb-12 max-w-4xl md:mb-16">{title}</h2>
-		</div>
+			<h2 class="heading silver">{title}</h2>
+		</header>
 		{@render children()}
 	</div>
 </section>

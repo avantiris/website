@@ -1,7 +1,7 @@
 # Avantiris
 
 Website des Vereins Avantiris – Think Tank für KI und die Zukunft der Gesellschaft.
-SvelteKit (statisch), Tailwind CSS, anime.js.
+SvelteKit (statisch), Tailwind CSS. Alle Animationen sind reines CSS.
 
 ## Entwickeln
 
@@ -21,15 +21,14 @@ npm run check      # Typen prüfen
 | Kontaktadresse, Sitz, Name  | `src/lib/site.ts`                                         |
 | Domain, Suchmaschinen (SEO) | `src/lib/site.ts`, `src/lib/seo.ts`, `Seo.svelte`         |
 | Aufbau der Seite            | `src/lib/components/Home.svelte`                          |
-| Scroll-Animation: Zeichnung | `src/lib/components/EpochsScene.svelte`                   |
-| Scroll-Animation: Ablauf    | `src/lib/components/Epochs.svelte`                        |
-| Arbeitsweise (Bild haftet)  | `src/lib/components/Approach.svelte`                      |
-| Einblenden beim Scrollen    | `src/lib/reveal.ts`, `src/app.css`                        |
+| Startbild                   | `src/lib/components/Hero.svelte`                          |
+| Zeitstrahl                  | `src/lib/components/Epochs.svelte`                        |
+| Arbeitsweise                | `src/lib/components/Approach.svelte`                      |
 | Logo                        | `src/lib/components/Logo.svelte`, `static/logo.svg`       |
-| Schrift, Textstile          | `src/app.css`                                             |
+| Schrift, Textstile, Bewegung | `src/app.css`                                            |
 | Statuten                    | `statuten/statuten.typ` → `npm run statuten`              |
 
 Deutsch ist die Hauptsprache (`/`), Englisch liegt unter `/en/`. `en.ts` muss
 dieselben Schlüssel haben wie `de.ts`; `npm run check` meldet, wenn etwas fehlt.
 
-Die Schrift Jost steht unter der SIL Open Font License (`statuten/fonts/OFL.txt`).
+Die Website nutzt San Francisco (Apple-Geräte) bzw. Inter. Die Schrift Jost der Statuten steht unter der SIL Open Font License (`statuten/fonts/OFL.txt`).

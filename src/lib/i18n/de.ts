@@ -30,7 +30,6 @@ export const de = {
 		language: 'Sprache'
 	},
 	epochs: {
-		scroll: 'Scrollen',
 		// One entry per scene of the opening animation, in order.
 		stages: [
 			{ year: '−10 000', label: 'Acker', text: 'Arbeit ist Handarbeit.' },

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { asset } from '$app/paths';
 	import { messages, type Locale } from '#lib/i18n/index.ts';
-	import { reveal } from '#lib/reveal.ts';
 	import { site } from '#lib/site.ts';
 	import Approach from './Approach.svelte';
 	import Epochs from './Epochs.svelte';
 	import Footer from './Footer.svelte';
 	import Header from './Header.svelte';
+	import Hero from './Hero.svelte';
 	import Programmes from './Programmes.svelte';
 	import Section from './Section.svelte';
 	import Seo from './Seo.svelte';
@@ -21,12 +21,14 @@
 <Header {lang} {t} />
 
 <main id="top">
-	<Epochs name={site.name} slogan={t.slogan} t={t.epochs} />
+	<Hero name={site.name} slogan={t.slogan} />
+
+	<Epochs t={t.epochs} />
 
 	<Section id="auftrag" number="01" label={t.mission.label} title={t.mission.title}>
-		<div class="grid gap-8 md:grid-cols-2 md:gap-16">
-			{#each t.mission.paragraphs as paragraph, i (paragraph)}
-				<p class="copy" use:reveal style:--reveal-delay="{i * 120}ms">{paragraph}</p>
+		<div class="mx-auto grid max-w-5xl gap-8 md:grid-cols-2 md:gap-16">
+			{#each t.mission.paragraphs as paragraph (paragraph)}
+				<p class="copy rise">{paragraph}</p>
 			{/each}
 		</div>
 	</Section>
@@ -41,18 +43,18 @@
 
 	<Section id="verein" number="04" label={t.association.label} title={t.association.title}>
 		<div class="grid gap-12 md:grid-cols-2 md:gap-16">
-			<dl class="border-b border-black" use:reveal>
+			<dl class="rise border-b border-white/10">
 				{#each t.association.facts as fact (fact.term)}
-					<div class="grid grid-cols-3 gap-4 border-t border-black py-4">
+					<div class="grid grid-cols-3 gap-4 border-t border-white/10 py-5">
 						<dt class="label pt-1">{fact.term}</dt>
-						<dd class="col-span-2 font-medium">{fact.text}</dd>
+						<dd class="col-span-2 text-neutral-200">{fact.text}</dd>
 					</div>
 				{/each}
 			</dl>
 
-			<div use:reveal style:--reveal-delay="120ms">
-				<h3 class="mb-4 text-2xl font-bold">{t.association.membershipTitle}</h3>
-				<p class="copy mb-8">{t.association.membership}</p>
+			<div class="card rise self-start p-8 md:p-10">
+				<h3 class="mb-4 text-2xl font-semibold md:text-3xl">{t.association.membershipTitle}</h3>
+				<p class="mb-8 leading-relaxed text-neutral-400">{t.association.membership}</p>
 
 				{#if site.email}
 					<p class="mb-8">
@@ -61,9 +63,10 @@
 					</p>
 				{/if}
 
+				<!-- Polished-metal button with a halo that grows on hover -->
 				<a
 					href={asset(site.statutes)}
-					class="label inline-block border-2 border-black bg-black px-6 py-4 text-white! hover:bg-white hover:text-black!"
+					class="inline-block rounded-full bg-linear-to-b from-white to-neutral-400 px-7 py-3.5 text-sm font-semibold tracking-wide text-black shadow-[0_0_2.5rem_rgb(255_255_255/0.2)] transition-shadow duration-300 hover:shadow-[0_0_3.5rem_rgb(255_255_255/0.4)]"
 				>
 					{t.association.statutes} ↓
 				</a>
