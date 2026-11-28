@@ -4,7 +4,7 @@ export const de = {
 	meta: {
 		title: 'Avantiris | Think Tank für KI und die Zukunft der Gesellschaft',
 		description:
-			'Unabhängiger, gemeinnütziger Think Tank. Wir erforschen, wie grosse Sprachmodelle Arbeit und Zusammenleben in der Schweiz verändern.',
+			'Unabhängiger, gemeinnütziger Think Tank. Wir erforschen, wie Sprachmodelle die Schweiz verändern.',
 		// Language tag for link previews (Open Graph).
 		locale: 'de_CH',
 		keywords: [
@@ -34,39 +34,39 @@ export const de = {
 			{ year: '−10 000', label: 'Acker', text: 'Arbeit ist Handarbeit.' },
 			{ year: '1800', label: 'Fabrik', text: 'Maschinen übernehmen die Kraft.' },
 			{ year: '1970', label: 'Büro', text: 'Die Arbeit wandert in den Kopf.' },
-			{ year: '2022', label: 'Modell', text: 'Sprachmodelle übernehmen erste Kopfarbeit.' },
+			{ year: '2022', label: 'Modell', text: 'Sprachmodelle übernehmen Kopfarbeit.' },
 			{ year: '20??', label: 'Offen', text: 'Und was macht dann der Mensch?' }
 		]
 	},
 	mission: {
 		label: 'Auftrag',
-		title: 'Wir untersuchen, was Sprachmodelle mit der Schweiz machen.',
+		title: 'Was machen Sprachmodelle mit der Schweiz?',
 		paragraphs: [
-			'Avantiris ist ein unabhängiger, gemeinnütziger Think Tank. Wir erforschen, wie grosse Sprachmodelle Arbeit, Wirtschaft und Zusammenleben in der Schweiz verändern.',
-			'Wir erheben Daten, vergleichen Perspektiven und veröffentlichen, was wir herausfinden.'
+			'Avantiris ist ein unabhängiger, gemeinnütziger Think Tank.',
+			'Wir erheben Daten, vergleichen Perspektiven und veröffentlichen die Ergebnisse.'
 		]
 	},
 	programmes: {
 		label: 'Programme',
-		title: 'Drei Programme, drei Zeithorizonte.',
+		title: 'Drei Programme.',
 		items: [
 			{
 				title: 'Arbeit im Wandel',
 				horizon: 'kurz- bis mittelfristig',
 				method: 'empirisch',
-				text: 'Wir erheben, welche Tätigkeiten Sprachmodelle in der Schweiz übernehmen, welche Berufe sich wandeln und wo neue Aufgaben entstehen.'
+				text: 'Welche Arbeit übernehmen Sprachmodelle, und welche entsteht neu?'
 			},
 			{
 				title: 'Szenarien',
 				horizon: 'mittel- bis langfristig',
-				method: 'empirisch, in Szenarien',
-				text: 'Wir entwickeln Szenarien für eine Wirtschaft und Gesellschaft, in der körperliche und geistige Arbeit automatisiert ist.'
+				method: 'szenariobasiert',
+				text: 'Wie sieht eine Wirtschaft aus, in der Arbeit automatisiert ist?'
 			},
 			{
 				title: 'Mensch und Sinn',
 				horizon: 'langfristig',
 				method: 'philosophisch',
-				text: 'Was tut der Mensch, wenn Maschinen die Arbeit erledigen, und worin findet er Sinn?'
+				text: 'Worin findet der Mensch Sinn, wenn Maschinen arbeiten?'
 			}
 		]
 	},
@@ -74,17 +74,11 @@ export const de = {
 		label: 'Arbeitsweise',
 		title: 'So arbeiten wir.',
 		items: [
-			{ title: 'Forschen', text: 'Analysen, Studien und Lösungsansätze.' },
-			{ title: 'Vermitteln', text: 'Veranstaltungen, Vorträge und Kurse.' },
-			{
-				title: 'Austauschen',
-				text: 'Dialog mit Bevölkerung, Bildung, Wissenschaft, Wirtschaft, Politik und Behörden.'
-			},
-			{ title: 'Zusammenarbeiten', text: 'Mit Organisationen, die ähnliche Ziele verfolgen.' },
-			{
-				title: 'Stellung nehmen',
-				text: 'Sachlich und parteipolitisch unabhängig, etwa in Vernehmlassungen.'
-			}
+			{ title: 'Forschen', text: 'Analysen und Studien.' },
+			{ title: 'Vermitteln', text: 'Vorträge und Kurse.' },
+			{ title: 'Austauschen', text: 'Mit Bevölkerung, Wissenschaft, Wirtschaft und Politik.' },
+			{ title: 'Zusammenarbeiten', text: 'Mit verwandten Organisationen.' },
+			{ title: 'Stellung nehmen', text: 'Sachlich und unabhängig.' }
 		]
 	},
 	association: {
@@ -93,16 +87,16 @@ export const de = {
 		facts: [
 			{ term: 'Rechtsform', text: 'Verein nach Art. 60 ff. ZGB' },
 			{ term: 'Sitz', text: 'Thun' },
-			{ term: 'Zweck', text: 'Ausschliesslich gemeinnützig, ohne Gewinnabsicht' },
-			{ term: 'Haltung', text: 'Parteipolitisch und konfessionell neutral' },
+			{ term: 'Zweck', text: 'Gemeinnützig, ohne Gewinnabsicht' },
+			{ term: 'Haltung', text: 'Politisch und konfessionell neutral' },
 			{
 				term: 'Transparenz',
-				text: 'Zuwendungen juristischer Personen über CHF 5’000 pro Jahr stehen im Jahresbericht.'
+				text: 'Zuwendungen juristischer Personen über CHF 5’000 pro Jahr legen wir offen.'
 			}
 		],
 		membershipTitle: 'Mitglied werden',
 		membership:
-			'Jede natürliche oder juristische Person, die den Vereinszweck unterstützt, kann Aktivmitglied mit Stimmrecht oder Fördermitglied werden. Gesuche gehen schriftlich an den Vorstand.',
+			'Wer den Vereinszweck unterstützt, kann Aktiv- oder Fördermitglied werden. Gesuche schriftlich an den Vorstand.',
 		contact: 'Kontakt',
 		statutes: 'Statuten (PDF)'
 	},
@@ -111,25 +105,25 @@ export const de = {
 		meta: {
 			title: 'Projekte | Avantiris',
 			description:
-				'Wir lassen Sprachmodelle vollständige Software bauen, um ihre Grenzen zu finden. Die Ergebnisse sind frei verfügbar, als Versuche und ohne Gewähr.'
+				'Software, vollständig von Sprachmodellen gebaut. Versuche, um ihre Grenzen zu finden. Frei verfügbar, ohne Gewähr.'
 		},
 		label: 'Projekte',
-		title: 'Wir testen, wo die Grenze liegt.',
-		lead: 'Um über KI zu diskutieren, muss man wissen, was sie heute kann. Deshalb lassen wir Sprachmodelle vollständige Software bauen. Menschen geben die Spezifikation vor, den Code schreiben die Modelle. Das nennt man auch «Vibe Coding».',
+		title: 'Wo liegt die Grenze?',
+		lead: 'Um zu wissen, was KI heute kann, lassen wir Sprachmodelle ganze Software bauen.',
 		principlesLabel: 'Einordnung',
 		principlesTitle: 'Was diese Projekte sind.',
 		principles: [
 			{
 				title: 'Keine Empfehlung',
-				text: 'Wir empfehlen nicht, Software so zu entwickeln, und sehen darin weder die Zukunft noch das Richtige. Die Projekte zeigen, wie weit heutige Modelle kommen und wo sie scheitern.'
+				text: 'Wir sehen darin weder die Zukunft noch das Richtige. Wir suchen die Grenze.'
 			},
 			{
 				title: 'Keine klassische Open Source',
-				text: 'Der Code ist frei lizenziert, damit alle ihn prüfen, nutzen und kritisieren können. Er ist nicht vergleichbar mit Projekten, in denen jahrelange Arbeit von Menschen steckt.'
+				text: 'Frei lizenziert, aber nicht vergleichbar mit jahrelanger Arbeit von Menschen.'
 			},
 			{
 				title: 'Ohne Gewähr',
-				text: 'Der Code stammt von Sprachmodellen und wurde nicht Zeile für Zeile geprüft. Er kann Fehler enthalten oder Daten verlieren. Nutzung auf eigene Verantwortung.'
+				text: 'Der Code kann Fehler enthalten. Nutzung auf eigene Verantwortung.'
 			}
 		],
 		listLabel: 'Versuche',
@@ -137,7 +131,6 @@ export const de = {
 		open: 'Öffnen',
 		source: 'Quellcode',
 		empty: 'Zurzeit sind keine Projekte veröffentlicht.',
-		note: 'Diese Liste wird beim Bau der Website von GitHub gelesen.',
-		all: 'Alle Repositories auf GitHub'
+		all: 'Alle auf GitHub'
 	}
 };

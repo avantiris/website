@@ -83,8 +83,7 @@
 			<p class="copy text-center">{p.empty}</p>
 		{/if}
 
-		<p class="mt-16 text-center text-sm text-neutral-500">
-			{p.note}
+		<p class="mt-16 text-center text-sm">
 			<a
 				href="https://github.com/{site.github.org}"
 				class="whitespace-nowrap text-neutral-300 underline underline-offset-4 transition-colors hover:text-white"
