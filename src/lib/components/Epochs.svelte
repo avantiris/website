@@ -31,7 +31,7 @@
 		</ol>
 
 		<div class="rise mt-28 text-center md:mt-44">
-			<p class="label mb-6">{open.year} — {open.label}</p>
+			<p class="label mb-6"><span class="mr-3">{open.year}</span>{open.label}</p>
 			<p class="heading silver mx-auto max-w-3xl md:text-7xl">{open.text}</p>
 		</div>
 	</div>

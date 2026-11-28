@@ -2,9 +2,9 @@ import type { Messages } from './index.ts';
 
 export const en: Messages = {
 	meta: {
-		title: 'Avantiris – Think tank for AI and the future of society',
+		title: 'Avantiris | Think tank for AI and the future of society',
 		description:
-			'Avantiris is an independent, non-profit think tank from Switzerland. We study how large language models are changing work and life in Switzerland.',
+			'Independent, non-profit Swiss think tank. We study how large language models are changing work and life in Switzerland.',
 		locale: 'en_GB',
 		keywords: [
 			'Avantiris',
@@ -39,10 +39,10 @@ export const en: Messages = {
 	},
 	mission: {
 		label: 'Mission',
-		title: 'We study what large language models are doing to Switzerland.',
+		title: 'We study what language models are doing to Switzerland.',
 		paragraphs: [
-			'Avantiris is an independent, non-profit Swiss think tank. We research how artificial intelligence – large language models (LLMs) above all – is changing work, the economy and the way people live together in Switzerland.',
-			'To do so we collect data, set different perspectives side by side and think possible developments through to the end: from the changes of the next few years to the question of what people do in a largely automated world. What we find, we publish.'
+			'Avantiris is an independent, non-profit think tank. We research how large language models are changing work, the economy and life in Switzerland.',
+			'We collect data, compare perspectives and publish what we find.'
 		]
 	},
 	programmes: {
@@ -53,45 +53,36 @@ export const en: Messages = {
 				title: 'Work in transition',
 				horizon: 'short to medium term',
 				method: 'empirical',
-				text: 'We measure how paid work in Switzerland is changing today and over the coming years: which tasks language models already take on, which occupations are shifting and where new tasks emerge.'
+				text: 'We measure which tasks language models take on in Switzerland, which occupations are shifting and where new tasks emerge.'
 			},
 			{
 				title: 'Scenarios',
 				horizon: 'medium to long term',
 				method: 'empirical, scenario-based',
-				text: 'What happens when physical and mental work are automated? On an empirical basis we develop possible future scenarios for the economy and society, and examine what they would mean for Switzerland.'
+				text: 'We develop scenarios for an economy and society in which physical and mental work is automated.'
 			},
 			{
 				title: 'Humans and meaning',
 				horizon: 'long term',
 				method: 'philosophical',
-				text: 'What do people do when machines do the work? Where do they find meaning? And how do we have to change as a society? This programme leaves empirical ground and asks the fundamental questions.'
+				text: 'What do people do when machines do the work, and where do they find meaning?'
 			}
 		]
 	},
 	approach: {
 		label: 'Approach',
-		title: 'Research, educate, take a position.',
+		title: 'How we work.',
 		items: [
-			{
-				title: 'Research',
-				text: 'We produce and publish analyses, studies and proposed solutions.'
-			},
-			{
-				title: 'Educate',
-				text: 'We organise events, talks, courses and other educational formats.'
-			},
+			{ title: 'Research', text: 'Analyses, studies and proposed solutions.' },
+			{ title: 'Educate', text: 'Events, talks and courses.' },
 			{
 				title: 'Exchange',
-				text: 'We seek dialogue with the public, education, science, business, politics and public authorities.'
+				text: 'Dialogue with the public, education, science, business, politics and authorities.'
 			},
-			{
-				title: 'Collaborate',
-				text: 'We work with organisations that pursue similar goals.'
-			},
+			{ title: 'Collaborate', text: 'With organisations that pursue similar goals.' },
 			{
 				title: 'Take a position',
-				text: 'We comment factually and independently of party politics, for example in public consultations and with position papers.'
+				text: 'Factual and independent of party politics, for example in public consultations.'
 			}
 		]
 	},
@@ -105,46 +96,46 @@ export const en: Messages = {
 			{ term: 'Stance', text: 'Neutral in party politics and religion' },
 			{
 				term: 'Transparency',
-				text: 'Contributions from legal entities above CHF 5,000 per year are disclosed in the annual report.'
+				text: 'Contributions from legal entities above CHF 5,000 per year appear in the annual report.'
 			}
 		],
 		membershipTitle: 'Become a member',
 		membership:
-			'Any natural or legal person who supports the purpose of the association can join – as an active member with voting rights or as a supporting member. Applications are sent in writing to the board.',
+			'Any natural or legal person who supports the association’s purpose can join as an active member with voting rights or as a supporting member. Applications go to the board in writing.',
 		contact: 'Contact',
 		statutes: 'Statutes (PDF, German)'
 	},
 	projects: {
 		meta: {
-			title: 'Projects – Avantiris',
+			title: 'Projects | Avantiris',
 			description:
-				'Avantiris has current language models build complete software to see where their limit is. The results are freely available – as experiments, not as a recommendation.'
+				'We have language models build complete software to find their limits. The results are freely available, as experiments and without warranty.'
 		},
 		label: 'Projects',
 		title: 'We test where the edge is.',
-		lead: 'To discuss AI seriously, you have to know what it can actually do today. So we try it out: we have current language models build complete software. People set the specification and the guardrails, the models write the code – an approach often called “vibe coding”.',
+		lead: 'To discuss AI, you have to know what it can do today. So we have language models build complete software. People set the specification, the models write the code. This is also called “vibe coding”.',
 		principlesLabel: 'In context',
-		principlesTitle: 'What these projects are – and what they are not.',
+		principlesTitle: 'What these projects are.',
 		principles: [
 			{
-				title: 'An experiment, not a recommendation',
-				text: 'We do not recommend building software this way. We claim neither that it is the future nor that it is right. The projects are measurements: they show how far today’s models get – and where they fail.'
+				title: 'Not a recommendation',
+				text: 'We do not recommend building software this way, and we see it as neither the future nor the right thing. The projects show how far today’s models get and where they fail.'
 			},
 			{
-				title: 'Not the same as open source built by hand',
-				text: 'We publish the results under free licences so that anyone can inspect, use and criticise them. But they are not comparable to open-source projects that hold years of careful human work – and should not be mistaken for them.'
+				title: 'Not classic open source',
+				text: 'The code is freely licensed so that anyone can inspect, use and criticise it. It is not comparable to projects that hold years of human work.'
 			},
 			{
-				title: 'No guarantee',
-				text: 'The code was written by language models and has not been reviewed line by line by people. The software may contain errors, behave unexpectedly or lose data. We give no warranty; you use it at your own risk.'
+				title: 'No warranty',
+				text: 'The code was written by language models and not reviewed line by line. It may contain errors or lose data. Use at your own risk.'
 			}
 		],
 		listLabel: 'Experiments',
-		listTitle: 'What came out of it.',
+		listTitle: 'The projects.',
 		open: 'Open',
 		source: 'Source code',
 		empty: 'No projects are published at the moment.',
-		note: 'This list is read directly from GitHub every time the website is built.',
+		note: 'This list is read from GitHub when the website is built.',
 		all: 'All repositories on GitHub'
 	},
 	footer: {

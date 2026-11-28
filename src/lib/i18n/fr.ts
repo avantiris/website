@@ -4,9 +4,9 @@ import type { Messages } from './index.ts';
 // written as   (narrow) and   so that a line never breaks there.
 export const fr: Messages = {
 	meta: {
-		title: 'Avantiris – Think tank pour l’IA et l’avenir de la société',
+		title: 'Avantiris | Think tank pour l’IA et l’avenir de la société',
 		description:
-			'Avantiris est un think tank suisse indépendant et d’utilité publique. Nous étudions comment les grands modèles de langage transforment le travail et la vie en société en Suisse.',
+			'Think tank suisse indépendant et d’utilité publique. Nous étudions comment les grands modèles de langage transforment le travail et la vie en Suisse.',
 		locale: 'fr_CH',
 		keywords: [
 			'Avantiris',
@@ -46,59 +46,50 @@ export const fr: Messages = {
 	},
 	mission: {
 		label: 'Mission',
-		title: 'Nous étudions ce que les grands modèles de langage font à la Suisse.',
+		title: 'Nous étudions ce que les modèles de langage font à la Suisse.',
 		paragraphs: [
-			'Avantiris est un think tank suisse indépendant et d’utilité publique. Nous étudions comment l’intelligence artificielle – en premier lieu les grands modèles de langage (LLM) – transforme le travail, l’économie et la vie en société en Suisse.',
-			'Pour cela, nous collectons des données, confrontons différents points de vue et pensons les évolutions possibles jusqu’au bout : des changements des prochaines années à la question de ce que fait l’être humain dans un monde largement automatisé. Ce que nous découvrons, nous le publions.'
+			'Avantiris est un think tank indépendant et d’utilité publique. Nous étudions comment les grands modèles de langage transforment le travail, l’économie et la vie en Suisse.',
+			'Nous collectons des données, comparons les points de vue et publions ce que nous découvrons.'
 		]
 	},
 	programmes: {
 		label: 'Programmes',
-		title: 'Trois programmes, trois horizons temporels.',
+		title: 'Trois programmes, trois horizons.',
 		items: [
 			{
 				title: 'Le travail en mutation',
 				horizon: 'court à moyen terme',
 				method: 'empirique',
-				text: 'Nous relevons comment le travail rémunéré évolue en Suisse, aujourd’hui et dans les années à venir : quelles tâches les modèles de langage assument déjà, quels métiers se transforment et où de nouvelles tâches apparaissent.'
+				text: 'Nous relevons quelles tâches les modèles de langage assument en Suisse, quels métiers se transforment et où de nouvelles tâches apparaissent.'
 			},
 			{
 				title: 'Scénarios',
 				horizon: 'moyen à long terme',
 				method: 'empirique, par scénarios',
-				text: 'Que se passe-t-il lorsque le travail physique et intellectuel est automatisé ? Sur une base empirique, nous élaborons des scénarios d’avenir possibles pour l’économie et la société et examinons ce qu’ils signifieraient pour la Suisse.'
+				text: 'Nous élaborons des scénarios pour une économie et une société où le travail physique et intellectuel est automatisé.'
 			},
 			{
 				title: 'L’humain et le sens',
 				horizon: 'long terme',
 				method: 'philosophique',
-				text: 'Que fait l’être humain lorsque les machines accomplissent le travail ? Où trouve-t-il du sens ? Et comment devons-nous changer en tant que société ? Ce programme quitte le terrain empirique et pose les questions de fond.'
+				text: 'Que fait l’être humain lorsque les machines accomplissent le travail, et où trouve-t-il du sens ?'
 			}
 		]
 	},
 	approach: {
 		label: 'Méthode',
-		title: 'Rechercher, transmettre, prendre position.',
+		title: 'Notre façon de travailler.',
 		items: [
-			{
-				title: 'Rechercher',
-				text: 'Nous élaborons et publions des analyses, des études et des pistes de solution.'
-			},
-			{
-				title: 'Transmettre',
-				text: 'Nous organisons des événements, des conférences, des cours et d’autres offres de formation.'
-			},
+			{ title: 'Rechercher', text: 'Analyses, études et pistes de solution.' },
+			{ title: 'Transmettre', text: 'Événements, conférences et cours.' },
 			{
 				title: 'Échanger',
-				text: 'Nous cherchons le dialogue avec la population, la formation, la science, l’économie, la politique et les autorités.'
+				text: 'Dialogue avec la population, la formation, la science, l’économie, la politique et les autorités.'
 			},
-			{
-				title: 'Collaborer',
-				text: 'Nous collaborons avec des organisations qui poursuivent des buts similaires.'
-			},
+			{ title: 'Collaborer', text: 'Avec des organisations qui poursuivent des buts similaires.' },
 			{
 				title: 'Prendre position',
-				text: 'Nous nous exprimons de manière factuelle et indépendante des partis, par exemple lors de procédures de consultation et par des prises de position.'
+				text: 'De manière factuelle et indépendante des partis, par exemple lors de consultations.'
 			}
 		]
 	},
@@ -112,46 +103,46 @@ export const fr: Messages = {
 			{ term: 'Position', text: 'Neutre sur les plans politique et confessionnel' },
 			{
 				term: 'Transparence',
-				text: 'Les contributions de personnes morales supérieures à CHF 5’000 par an sont publiées dans le rapport annuel.'
+				text: 'Les contributions de personnes morales supérieures à CHF 5’000 par an figurent dans le rapport annuel.'
 			}
 		],
 		membershipTitle: 'Devenir membre',
 		membership:
-			'Toute personne physique ou morale qui soutient le but de l’association peut devenir membre – comme membre actif avec droit de vote ou comme membre de soutien. Les demandes d’admission sont adressées par écrit au comité.',
+			'Toute personne physique ou morale qui soutient le but de l’association peut devenir membre actif avec droit de vote ou membre de soutien. Les demandes sont adressées par écrit au comité.',
 		contact: 'Contact',
 		statutes: 'Statuts (PDF, en allemand)'
 	},
 	projects: {
 		meta: {
-			title: 'Projets – Avantiris',
+			title: 'Projets | Avantiris',
 			description:
-				'Avantiris fait construire des logiciels complets par les modèles de langage actuels pour voir où se situe leur limite. Les résultats sont librement disponibles – comme expériences, non comme recommandation.'
+				'Nous faisons construire des logiciels complets par des modèles de langage pour trouver leurs limites. Les résultats sont librement disponibles, comme expériences et sans garantie.'
 		},
 		label: 'Projets',
 		title: 'Nous testons où se situe la limite.',
-		lead: 'Pour débattre sérieusement de l’IA, il faut savoir ce dont elle est réellement capable aujourd’hui. Nous l’essayons donc : nous faisons construire des logiciels complets par les modèles de langage actuels. Des personnes fixent la spécification et les garde-fous, les modèles écrivent le code – une démarche souvent appelée « vibe coding ».',
+		lead: 'Pour débattre de l’IA, il faut savoir ce dont elle est capable aujourd’hui. Nous faisons donc construire des logiciels complets par des modèles de langage. Des personnes fixent la spécification, les modèles écrivent le code. On appelle aussi cela le « vibe coding ».',
 		principlesLabel: 'Mise en contexte',
-		principlesTitle: 'Ce que sont ces projets – et ce qu’ils ne sont pas.',
+		principlesTitle: 'Ce que sont ces projets.',
 		principles: [
 			{
-				title: 'Une expérience, pas une recommandation',
-				text: 'Nous ne recommandons pas de développer des logiciels de cette manière. Nous n’affirmons ni que c’est l’avenir, ni que c’est juste. Les projets sont des mesures : ils montrent jusqu’où vont les modèles actuels – et où ils échouent.'
+				title: 'Pas une recommandation',
+				text: 'Nous ne recommandons pas de développer des logiciels ainsi et n’y voyons ni l’avenir ni la bonne voie. Les projets montrent jusqu’où vont les modèles actuels et où ils échouent.'
 			},
 			{
-				title: 'Pas la même chose que l’open source fait main',
-				text: 'Nous publions les résultats sous licences libres afin que chacun puisse les examiner, les utiliser et les critiquer. Ils ne sont toutefois pas comparables aux projets open source qui renferment des années de travail humain minutieux – et ne doivent pas être confondus avec eux.'
+				title: 'Pas de l’open source classique',
+				text: 'Le code est sous licence libre afin que chacun puisse l’examiner, l’utiliser et le critiquer. Il n’est pas comparable aux projets qui renferment des années de travail humain.'
 			},
 			{
 				title: 'Sans garantie',
-				text: 'Le code a été écrit par des modèles de langage et n’a pas été relu ligne par ligne par des personnes. Le logiciel peut contenir des erreurs, se comporter de manière inattendue ou perdre des données. Nous ne donnons aucune garantie ; l’utilisation se fait à vos propres risques.'
+				text: 'Le code a été écrit par des modèles de langage et n’a pas été relu ligne par ligne. Il peut contenir des erreurs ou perdre des données. Utilisation à vos propres risques.'
 			}
 		],
 		listLabel: 'Expériences',
-		listTitle: 'Ce qui en est sorti.',
+		listTitle: 'Les projets.',
 		open: 'Ouvrir',
 		source: 'Code source',
 		empty: 'Aucun projet n’est publié pour le moment.',
-		note: 'Cette liste est lue directement sur GitHub à chaque construction du site.',
+		note: 'Cette liste est lue sur GitHub lors de la construction du site.',
 		all: 'Tous les dépôts sur GitHub'
 	},
 	footer: {

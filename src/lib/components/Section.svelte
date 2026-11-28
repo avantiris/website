@@ -15,7 +15,7 @@
 	<div class="hairline"></div>
 	<div class="page py-28 md:py-44">
 		<header class="rise mx-auto mb-16 max-w-4xl text-center md:mb-24">
-			<p class="label mb-6">{number} — {label}</p>
+			<p class="label mb-6"><span class="mr-3">{number}</span>{label}</p>
 			<h2 class="heading silver">{title}</h2>
 		</header>
 		{@render children()}

@@ -1,10 +1,10 @@
-// German is the source text. en.ts must have exactly the same shape –
-// TypeScript reports any key that is missing there.
+// German is the source text. The other languages must have exactly the
+// same shape: TypeScript reports any key that is missing there.
 export const de = {
 	meta: {
-		title: 'Avantiris – Think Tank für KI und die Zukunft der Gesellschaft',
+		title: 'Avantiris | Think Tank für KI und die Zukunft der Gesellschaft',
 		description:
-			'Avantiris ist ein unabhängiger, gemeinnütziger Think Tank. Wir erforschen, wie grosse Sprachmodelle die Arbeit und das Zusammenleben in der Schweiz verändern.',
+			'Unabhängiger, gemeinnütziger Think Tank. Wir erforschen, wie grosse Sprachmodelle Arbeit und Zusammenleben in der Schweiz verändern.',
 		// Language tag for link previews (Open Graph).
 		locale: 'de_CH',
 		keywords: [
@@ -31,7 +31,7 @@ export const de = {
 		language: 'Sprache'
 	},
 	epochs: {
-		// One entry per scene of the opening animation, in order.
+		// The timeline below the opening screen, in order. The last one is the open question.
 		stages: [
 			{ year: '−10 000', label: 'Acker', text: 'Arbeit ist Handarbeit.' },
 			{ year: '1800', label: 'Fabrik', text: 'Maschinen übernehmen die Kraft.' },
@@ -42,10 +42,10 @@ export const de = {
 	},
 	mission: {
 		label: 'Auftrag',
-		title: 'Wir untersuchen, was grosse Sprachmodelle mit der Schweiz machen.',
+		title: 'Wir untersuchen, was Sprachmodelle mit der Schweiz machen.',
 		paragraphs: [
-			'Avantiris ist ein unabhängiger, gemeinnütziger Schweizer Think Tank. Wir erforschen, wie künstliche Intelligenz – allen voran grosse Sprachmodelle (LLMs) – die Arbeit, die Wirtschaft und das Zusammenleben der Menschen in der Schweiz verändert.',
-			'Dafür erheben wir Daten, stellen unterschiedliche Perspektiven nebeneinander und denken mögliche Entwicklungen zu Ende: von den Veränderungen der nächsten Jahre bis zur Frage, was der Mensch in einer weitgehend automatisierten Welt tut. Was wir herausfinden, veröffentlichen wir.'
+			'Avantiris ist ein unabhängiger, gemeinnütziger Think Tank. Wir erforschen, wie grosse Sprachmodelle Arbeit, Wirtschaft und Zusammenleben in der Schweiz verändern.',
+			'Wir erheben Daten, vergleichen Perspektiven und veröffentlichen, was wir herausfinden.'
 		]
 	},
 	programmes: {
@@ -56,45 +56,36 @@ export const de = {
 				title: 'Arbeit im Wandel',
 				horizon: 'kurz- bis mittelfristig',
 				method: 'empirisch',
-				text: 'Wir erheben, wie sich die Erwerbsarbeit in der Schweiz heute und in den kommenden Jahren verändert: welche Tätigkeiten Sprachmodelle bereits übernehmen, welche Berufe sich wandeln und wo neue Aufgaben entstehen.'
+				text: 'Wir erheben, welche Tätigkeiten Sprachmodelle in der Schweiz übernehmen, welche Berufe sich wandeln und wo neue Aufgaben entstehen.'
 			},
 			{
 				title: 'Szenarien',
 				horizon: 'mittel- bis langfristig',
 				method: 'empirisch, in Szenarien',
-				text: 'Was geschieht, wenn körperliche und geistige Arbeit automatisiert werden? Auf empirischer Grundlage entwickeln wir mögliche Zukunftsszenarien für Wirtschaft und Gesellschaft und prüfen, was sie für die Schweiz bedeuten würden.'
+				text: 'Wir entwickeln Szenarien für eine Wirtschaft und Gesellschaft, in der körperliche und geistige Arbeit automatisiert ist.'
 			},
 			{
 				title: 'Mensch und Sinn',
 				horizon: 'langfristig',
 				method: 'philosophisch',
-				text: 'Was tut der Mensch, wenn Maschinen die Arbeit erledigen? Worin findet er Sinn? Und wie müssen wir uns als Gesellschaft verändern? Dieses Programm verlässt die Empirie und stellt die grundsätzlichen Fragen.'
+				text: 'Was tut der Mensch, wenn Maschinen die Arbeit erledigen, und worin findet er Sinn?'
 			}
 		]
 	},
 	approach: {
 		label: 'Arbeitsweise',
-		title: 'Forschen, vermitteln, Stellung nehmen.',
+		title: 'So arbeiten wir.',
 		items: [
-			{
-				title: 'Forschen',
-				text: 'Wir erarbeiten und veröffentlichen Analysen, Studien und Lösungsansätze.'
-			},
-			{
-				title: 'Vermitteln',
-				text: 'Wir organisieren Veranstaltungen, Vorträge, Kurse und weitere Bildungsangebote.'
-			},
+			{ title: 'Forschen', text: 'Analysen, Studien und Lösungsansätze.' },
+			{ title: 'Vermitteln', text: 'Veranstaltungen, Vorträge und Kurse.' },
 			{
 				title: 'Austauschen',
-				text: 'Wir suchen den Dialog mit Bevölkerung, Bildung, Wissenschaft, Wirtschaft, Politik und Behörden.'
+				text: 'Dialog mit Bevölkerung, Bildung, Wissenschaft, Wirtschaft, Politik und Behörden.'
 			},
-			{
-				title: 'Zusammenarbeiten',
-				text: 'Wir arbeiten mit Organisationen zusammen, die ähnliche Ziele verfolgen.'
-			},
+			{ title: 'Zusammenarbeiten', text: 'Mit Organisationen, die ähnliche Ziele verfolgen.' },
 			{
 				title: 'Stellung nehmen',
-				text: 'Wir äussern uns sachlich und parteipolitisch unabhängig, etwa in Vernehmlassungen und mit Positionspapieren.'
+				text: 'Sachlich und parteipolitisch unabhängig, etwa in Vernehmlassungen.'
 			}
 		]
 	},
@@ -108,47 +99,47 @@ export const de = {
 			{ term: 'Haltung', text: 'Parteipolitisch und konfessionell neutral' },
 			{
 				term: 'Transparenz',
-				text: 'Zuwendungen juristischer Personen über CHF 5’000 pro Jahr legen wir im Jahresbericht offen.'
+				text: 'Zuwendungen juristischer Personen über CHF 5’000 pro Jahr stehen im Jahresbericht.'
 			}
 		],
 		membershipTitle: 'Mitglied werden',
 		membership:
-			'Mitglied kann jede natürliche oder juristische Person werden, die den Vereinszweck unterstützt – als Aktivmitglied mit Stimmrecht oder als Fördermitglied. Aufnahmegesuche gehen schriftlich an den Vorstand.',
+			'Jede natürliche oder juristische Person, die den Vereinszweck unterstützt, kann Aktivmitglied mit Stimmrecht oder Fördermitglied werden. Gesuche gehen schriftlich an den Vorstand.',
 		contact: 'Kontakt',
 		statutes: 'Statuten (PDF)'
 	},
 	// The projects page. The projects themselves come from GitHub (src/lib/server/github.ts).
 	projects: {
 		meta: {
-			title: 'Projekte – Avantiris',
+			title: 'Projekte | Avantiris',
 			description:
-				'Avantiris lässt aktuelle Sprachmodelle vollständige Software bauen, um zu sehen, wo ihre Grenze liegt. Die Ergebnisse sind frei verfügbar – als Versuche, nicht als Empfehlung.'
+				'Wir lassen Sprachmodelle vollständige Software bauen, um ihre Grenzen zu finden. Die Ergebnisse sind frei verfügbar, als Versuche und ohne Gewähr.'
 		},
 		label: 'Projekte',
 		title: 'Wir testen, wo die Grenze liegt.',
-		lead: 'Wer ernsthaft über KI diskutieren will, muss wissen, was sie heute tatsächlich kann. Deshalb probieren wir es aus: Wir lassen aktuelle Sprachmodelle vollständige Software bauen. Menschen geben Spezifikation und Leitplanken vor, den Code schreiben die Modelle – ein Vorgehen, das oft «Vibe Coding» genannt wird.',
+		lead: 'Um über KI zu diskutieren, muss man wissen, was sie heute kann. Deshalb lassen wir Sprachmodelle vollständige Software bauen. Menschen geben die Spezifikation vor, den Code schreiben die Modelle. Das nennt man auch «Vibe Coding».',
 		principlesLabel: 'Einordnung',
-		principlesTitle: 'Was diese Projekte sind – und was nicht.',
+		principlesTitle: 'Was diese Projekte sind.',
 		principles: [
 			{
-				title: 'Ein Versuch, keine Empfehlung',
-				text: 'Wir empfehlen nicht, Software so zu entwickeln. Wir behaupten weder, dass dies die Zukunft ist, noch dass es richtig ist. Die Projekte sind Messungen: Sie zeigen, wie weit heutige Modelle kommen – und wo sie scheitern.'
+				title: 'Keine Empfehlung',
+				text: 'Wir empfehlen nicht, Software so zu entwickeln, und sehen darin weder die Zukunft noch das Richtige. Die Projekte zeigen, wie weit heutige Modelle kommen und wo sie scheitern.'
 			},
 			{
-				title: 'Nicht dasselbe wie gewachsene Open Source',
-				text: 'Wir veröffentlichen die Ergebnisse unter freien Lizenzen, damit alle sie prüfen, nutzen und kritisieren können. Mit Open-Source-Projekten, in denen jahrelange, sorgfältige Arbeit von Menschen steckt, sind sie aber nicht vergleichbar – und sollen nicht damit verwechselt werden.'
+				title: 'Keine klassische Open Source',
+				text: 'Der Code ist frei lizenziert, damit alle ihn prüfen, nutzen und kritisieren können. Er ist nicht vergleichbar mit Projekten, in denen jahrelange Arbeit von Menschen steckt.'
 			},
 			{
 				title: 'Ohne Gewähr',
-				text: 'Der Code stammt von Sprachmodellen und wurde nicht Zeile für Zeile von Menschen geprüft. Die Software kann Fehler enthalten, sich unerwartet verhalten oder Daten verlieren. Wir geben keine Garantie; die Nutzung erfolgt auf eigene Verantwortung.'
+				text: 'Der Code stammt von Sprachmodellen und wurde nicht Zeile für Zeile geprüft. Er kann Fehler enthalten oder Daten verlieren. Nutzung auf eigene Verantwortung.'
 			}
 		],
 		listLabel: 'Versuche',
-		listTitle: 'Was dabei entstanden ist.',
+		listTitle: 'Die Projekte.',
 		open: 'Öffnen',
 		source: 'Quellcode',
 		empty: 'Zurzeit sind keine Projekte veröffentlicht.',
-		note: 'Diese Liste wird bei jedem Bau der Website direkt von GitHub gelesen.',
+		note: 'Diese Liste wird beim Bau der Website von GitHub gelesen.',
 		all: 'Alle Repositories auf GitHub'
 	},
 	footer: {
