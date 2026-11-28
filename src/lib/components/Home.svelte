@@ -75,4 +75,4 @@
 	</Section>
 </main>
 
-<Footer {t} />
+<Footer {lang} {t} />

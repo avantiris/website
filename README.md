@@ -1,34 +1,21 @@
 # Avantiris
 
-Website des Vereins Avantiris – Think Tank für KI und die Zukunft der Gesellschaft.
-SvelteKit (statisch), Tailwind CSS. Alle Animationen sind reines CSS.
-
-## Entwickeln
+Website of the Avantiris association, a think tank for AI and the future of society.
+Static SvelteKit site with Tailwind CSS, in German (`/`) and English (`/en/`).
 
 ```sh
-nix develop        # nur auf NixOS/Nix nötig: stellt node und typst bereit
+nix develop        # optional: provides node and typst
 npm install
-npm run dev        # lokale Vorschau
-npm run build      # statische Seite nach ./build
-npm run check      # Typen prüfen
+npm run dev        # local preview
+npm run build      # static site in ./build
+npm run check      # type check
+npm run statuten   # rebuild the statutes PDF
 ```
 
-## Wo ist was
+The projects page lists the public repositories of
+[github.com/avantiris](https://github.com/avantiris). They are read from the GitHub API
+on every build, so the build needs network access. Set `GITHUB_TOKEN` if you hit the
+rate limit. A project's icon is the first image in its README that is a file in the repository.
 
-| Was                         | Wo                                                        |
-| --------------------------- | --------------------------------------------------------- |
-| Texte (Deutsch / Englisch)  | `src/lib/i18n/de.ts`, `src/lib/i18n/en.ts`                |
-| Kontaktadresse, Sitz, Name  | `src/lib/site.ts`                                         |
-| Domain, Suchmaschinen (SEO) | `src/lib/site.ts`, `src/lib/seo.ts`, `Seo.svelte`         |
-| Aufbau der Seite            | `src/lib/components/Home.svelte`                          |
-| Startbild                   | `src/lib/components/Hero.svelte`                          |
-| Zeitstrahl                  | `src/lib/components/Epochs.svelte`                        |
-| Arbeitsweise                | `src/lib/components/Approach.svelte`                      |
-| Logo                        | `src/lib/components/Logo.svelte`, `static/logo.svg`       |
-| Schrift, Textstile, Bewegung | `src/app.css`                                            |
-| Statuten                    | `statuten/statuten.typ` → `npm run statuten`              |
-
-Deutsch ist die Hauptsprache (`/`), Englisch liegt unter `/en/`. `en.ts` muss
-dieselben Schlüssel haben wie `de.ts`; `npm run check` meldet, wenn etwas fehlt.
-
-Die Website nutzt San Francisco (Apple-Geräte) bzw. Inter. Die Schrift Jost der Statuten steht unter der SIL Open Font License (`statuten/fonts/OFL.txt`).
+Texts are in `src/lib/i18n`, site settings in `src/lib/site.ts`.
+The font Jost used in the statutes is under the SIL Open Font License (`statuten/fonts/OFL.txt`).

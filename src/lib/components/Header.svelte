@@ -1,11 +1,15 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { locales, pathFor, type Locale, type Messages } from '#lib/i18n/index.ts';
+	import { locales, pathFor, type Locale, type Messages, type Page } from '#lib/i18n/index.ts';
 	import { site } from '#lib/site.ts';
 	import Logo from './Logo.svelte';
 	import Wordmark from './Wordmark.svelte';
 
-	let { lang, t }: { lang: Locale; t: Messages } = $props();
+	let { lang, t, page = 'home' }: { lang: Locale; t: Messages; page?: Page } = $props();
+
+	// The sections live on the home page: there the links only scroll,
+	// from any other page they lead back to it first.
+	let home = $derived(page === 'home' ? '' : resolve(pathFor(lang)).replace(/\/?$/, '/'));
 </script>
 
 <!-- Frosted bar: the page shines through, blurred. -->
@@ -16,15 +20,23 @@
 			<span class="text-base"><Wordmark name={site.name} /></span>
 		</a>
 
-		<nav class="label flex items-center gap-8">
-			<a href="#programme" class="hidden transition-colors hover:text-white md:block">{t.nav.programmes}</a>
-			<a href="#arbeitsweise" class="hidden transition-colors hover:text-white md:block">{t.nav.approach}</a>
-			<a href="#verein" class="hidden transition-colors hover:text-white md:block">{t.nav.association}</a>
+		<nav class="label flex items-center gap-5 md:gap-8">
+			<a href="{home}#programme" class="hidden transition-colors hover:text-white md:block">{t.nav.programmes}</a>
+			<a href="{home}#arbeitsweise" class="hidden transition-colors hover:text-white md:block">{t.nav.approach}</a>
+			<a href="{home}#verein" class="hidden transition-colors hover:text-white md:block">{t.nav.association}</a>
+			<!-- The only link to another page, so it stays visible on phones too. -->
+			<a
+				href={resolve(pathFor(lang, 'projects'))}
+				aria-current={page === 'projects' ? 'page' : undefined}
+				class={page === 'projects' ? 'text-white' : 'transition-colors hover:text-white'}
+			>
+				{t.nav.projects}
+			</a>
 
 			<span class="flex gap-3" aria-label={t.nav.language}>
 				{#each locales as locale (locale)}
 					<a
-						href={resolve(pathFor(locale))}
+						href={resolve(pathFor(locale, page))}
 						hreflang={locale}
 						aria-current={locale === lang ? 'true' : undefined}
 						class={locale === lang ? 'text-white' : 'transition-colors hover:text-white'}

@@ -27,6 +27,7 @@ export const de = {
 		programmes: 'Programme',
 		approach: 'Arbeitsweise',
 		association: 'Verein',
+		projects: 'Projekte',
 		language: 'Sprache'
 	},
 	epochs: {
@@ -115,6 +116,40 @@ export const de = {
 			'Mitglied kann jede natürliche oder juristische Person werden, die den Vereinszweck unterstützt – als Aktivmitglied mit Stimmrecht oder als Fördermitglied. Aufnahmegesuche gehen schriftlich an den Vorstand.',
 		contact: 'Kontakt',
 		statutes: 'Statuten (PDF)'
+	},
+	// The projects page. The projects themselves come from GitHub (src/lib/server/github.ts).
+	projects: {
+		meta: {
+			title: 'Projekte – Avantiris',
+			description:
+				'Avantiris lässt aktuelle Sprachmodelle vollständige Software bauen, um zu sehen, wo ihre Grenze liegt. Die Ergebnisse sind frei verfügbar – als Versuche, nicht als Empfehlung.'
+		},
+		label: 'Projekte',
+		title: 'Wir testen, wo die Grenze liegt.',
+		lead: 'Wer ernsthaft über KI diskutieren will, muss wissen, was sie heute tatsächlich kann. Deshalb probieren wir es aus: Wir lassen aktuelle Sprachmodelle vollständige Software bauen. Menschen geben Spezifikation und Leitplanken vor, den Code schreiben die Modelle – ein Vorgehen, das oft «Vibe Coding» genannt wird.',
+		principlesLabel: 'Einordnung',
+		principlesTitle: 'Was diese Projekte sind – und was nicht.',
+		principles: [
+			{
+				title: 'Ein Versuch, keine Empfehlung',
+				text: 'Wir empfehlen nicht, Software so zu entwickeln. Wir behaupten weder, dass dies die Zukunft ist, noch dass es richtig ist. Die Projekte sind Messungen: Sie zeigen, wie weit heutige Modelle kommen – und wo sie scheitern.'
+			},
+			{
+				title: 'Nicht dasselbe wie gewachsene Open Source',
+				text: 'Wir veröffentlichen die Ergebnisse unter freien Lizenzen, damit alle sie prüfen, nutzen und kritisieren können. Mit Open-Source-Projekten, in denen jahrelange, sorgfältige Arbeit von Menschen steckt, sind sie aber nicht vergleichbar – und sollen nicht damit verwechselt werden.'
+			},
+			{
+				title: 'Ohne Gewähr',
+				text: 'Der Code stammt von Sprachmodellen und wurde nicht Zeile für Zeile von Menschen geprüft. Die Software kann Fehler enthalten, sich unerwartet verhalten oder Daten verlieren. Wir geben keine Garantie; die Nutzung erfolgt auf eigene Verantwortung.'
+			}
+		],
+		listLabel: 'Versuche',
+		listTitle: 'Was dabei entstanden ist.',
+		open: 'Öffnen',
+		source: 'Quellcode',
+		empty: 'Zurzeit sind keine Projekte veröffentlicht.',
+		note: 'Diese Liste wird bei jedem Bau der Website direkt von GitHub gelesen.',
+		all: 'Alle Repositories auf GitHub'
 	},
 	footer: {
 		top: 'Nach oben'

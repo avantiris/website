@@ -25,6 +25,7 @@ export const en: Messages = {
 		programmes: 'Programmes',
 		approach: 'Approach',
 		association: 'Association',
+		projects: 'Projects',
 		language: 'Language'
 	},
 	epochs: {
@@ -112,6 +113,39 @@ export const en: Messages = {
 			'Any natural or legal person who supports the purpose of the association can join – as an active member with voting rights or as a supporting member. Applications are sent in writing to the board.',
 		contact: 'Contact',
 		statutes: 'Statutes (PDF, German)'
+	},
+	projects: {
+		meta: {
+			title: 'Projects – Avantiris',
+			description:
+				'Avantiris has current language models build complete software to see where their limit is. The results are freely available – as experiments, not as a recommendation.'
+		},
+		label: 'Projects',
+		title: 'We test where the edge is.',
+		lead: 'To discuss AI seriously, you have to know what it can actually do today. So we try it out: we have current language models build complete software. People set the specification and the guardrails, the models write the code – an approach often called “vibe coding”.',
+		principlesLabel: 'In context',
+		principlesTitle: 'What these projects are – and what they are not.',
+		principles: [
+			{
+				title: 'An experiment, not a recommendation',
+				text: 'We do not recommend building software this way. We claim neither that it is the future nor that it is right. The projects are measurements: they show how far today’s models get – and where they fail.'
+			},
+			{
+				title: 'Not the same as open source built by hand',
+				text: 'We publish the results under free licences so that anyone can inspect, use and criticise them. But they are not comparable to open-source projects that hold years of careful human work – and should not be mistaken for them.'
+			},
+			{
+				title: 'No guarantee',
+				text: 'The code was written by language models and has not been reviewed line by line by people. The software may contain errors, behave unexpectedly or lose data. We give no warranty; you use it at your own risk.'
+			}
+		],
+		listLabel: 'Experiments',
+		listTitle: 'What came out of it.',
+		open: 'Open',
+		source: 'Source code',
+		empty: 'No projects are published at the moment.',
+		note: 'This list is read directly from GitHub every time the website is built.',
+		all: 'All repositories on GitHub'
 	},
 	footer: {
 		top: 'Back to top'

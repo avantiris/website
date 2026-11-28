@@ -1,4 +1,11 @@
-import { defaultLocale, locales, messages, pathFor, type Locale } from '#lib/i18n/index.ts';
+import {
+	defaultLocale,
+	locales,
+	messages,
+	pathFor,
+	type Locale,
+	type Page
+} from '#lib/i18n/index.ts';
 import { site } from '#lib/site.ts';
 
 // Full address of a file in static/, e.g. the preview picture.
@@ -8,25 +15,32 @@ export function absoluteAsset(file: string) {
 
 // Full address of a language version, always with a slash at the end
 // (the pages are written as /en/index.html).
-export function absoluteUrl(locale: Locale) {
-	const path = pathFor(locale);
+export function absoluteUrl(locale: Locale, page: Page = 'home') {
+	const path = pathFor(locale, page);
 	return site.url + (path.endsWith('/') ? path : `${path}/`);
 }
 
-// Every language version with its address. `x-default` tells search engines
-// which one to show when none of the languages fits the visitor.
-export function alternates() {
+// Every language version of a page with its address. `x-default` tells search
+// engines which one to show when none of the languages fits the visitor.
+export function alternates(page: Page = 'home') {
 	return [
-		...locales.map((locale) => ({ hreflang: locale as string, href: absoluteUrl(locale) })),
-		{ hreflang: 'x-default', href: absoluteUrl(defaultLocale) }
+		...locales.map((locale) => ({ hreflang: locale as string, href: absoluteUrl(locale, page) })),
+		{ hreflang: 'x-default', href: absoluteUrl(defaultLocale, page) }
 	];
 }
 
-// Structured data (schema.org) for one language version: who the organisation
-// is, what the website is and what this page is.
-export function structuredData(locale: Locale) {
+// Title and description of a page. The home page uses the general ones.
+export function pageMeta(locale: Locale, page: Page = 'home') {
 	const t = messages[locale];
-	const url = absoluteUrl(locale);
+	return page === 'home' ? t.meta : { ...t.meta, ...t[page].meta };
+}
+
+// Structured data (schema.org) for one page in one language: who the
+// organisation is, what the website is and what this page is.
+export function structuredData(locale: Locale, page: Page = 'home') {
+	const t = messages[locale];
+	const meta = pageMeta(locale, page);
+	const url = absoluteUrl(locale, page);
 	const organisation = `${site.url}/#organization`;
 	const website = `${site.url}/#website`;
 
@@ -60,8 +74,8 @@ export function structuredData(locale: Locale) {
 				'@type': 'WebPage',
 				'@id': `${url}#webpage`,
 				url,
-				name: t.meta.title,
-				description: t.meta.description,
+				name: meta.title,
+				description: meta.description,
 				inLanguage: locale,
 				isPartOf: { '@id': website },
 				about: { '@id': organisation },

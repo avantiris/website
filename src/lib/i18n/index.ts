@@ -12,11 +12,17 @@ export type Messages = typeof de;
 export const locales = Object.keys(messages) as Locale[];
 export const defaultLocale: Locale = 'de';
 
-// Where each language lives. Must match the folders in src/routes.
-const paths = { de: '/', en: '/en' } as const;
+// Where each page lives in each language. Must match the folders in src/routes.
+const paths = {
+	home: { de: '/', en: '/en' },
+	projects: { de: '/projekte', en: '/en/projects' }
+} as const;
 
-export function pathFor(locale: Locale) {
-	return paths[locale];
+export type Page = keyof typeof paths;
+export const pages = Object.keys(paths) as Page[];
+
+export function pathFor(locale: Locale, page: Page = 'home') {
+	return paths[page][locale];
 }
 
 export function localeFromPath(pathname: string): Locale {

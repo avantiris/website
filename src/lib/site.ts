@@ -6,4 +6,7 @@ export const site = {
   seat: "Thun",
   statutes: "Statuten_Avantiris.pdf",
   email: "",
+  // The projects page lists every public repository of this GitHub
+  // organisation, read at build time. `exclude` leaves some out.
+  github: { org: "avantiris", exclude: ["website", ".github"] as string[] },
 } as const;

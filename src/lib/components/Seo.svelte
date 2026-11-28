@@ -1,20 +1,20 @@
 <script lang="ts">
-	import { locales, messages, type Locale } from '#lib/i18n/index.ts';
-	import { absoluteAsset, absoluteUrl, alternates, structuredData } from '#lib/seo.ts';
+	import { locales, messages, type Locale, type Page } from '#lib/i18n/index.ts';
+	import { absoluteAsset, absoluteUrl, alternates, pageMeta, structuredData } from '#lib/seo.ts';
 	import { site } from '#lib/site.ts';
 
 	/*
 	 * Everything search engines and link previews read from the <head>.
 	 * The texts come from `meta` in the i18n files, the addresses from site.ts.
 	 */
-	let { lang }: { lang: Locale } = $props();
+	let { lang, page = 'home' }: { lang: Locale; page?: Page } = $props();
 
-	let meta = $derived(messages[lang].meta);
-	let url = $derived(absoluteUrl(lang));
+	let meta = $derived(pageMeta(lang, page));
+	let url = $derived(absoluteUrl(lang, page));
 	let image = absoluteAsset(site.shareImage.file);
 
 	// "<" is escaped so that no text can ever close the script tag early.
-	let jsonLd = $derived(JSON.stringify(structuredData(lang)).replace(/</g, '\\u003c'));
+	let jsonLd = $derived(JSON.stringify(structuredData(lang, page)).replace(/</g, '\\u003c'));
 </script>
 
 <svelte:head>
@@ -34,7 +34,7 @@
 
 	<!-- One official address per language, and where the other languages live. -->
 	<link rel="canonical" href={url} />
-	{#each alternates() as alternate (alternate.hreflang)}
+	{#each alternates(page) as alternate (alternate.hreflang)}
 		<link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
 	{/each}
 
