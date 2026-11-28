@@ -22,8 +22,6 @@
 		background: black;
 		/* No visible scrollbar – the page still scrolls normally. */
 		scrollbar-width: none;
-		scroll-behavior: smooth;
-		scroll-padding-top: 5rem;
 	}
 
 	html::-webkit-scrollbar {

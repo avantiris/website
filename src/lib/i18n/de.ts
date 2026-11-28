@@ -24,9 +24,7 @@ export const de = {
 	},
 	slogan: 'Think Tank für KI und die Zukunft der Gesellschaft',
 	nav: {
-		programmes: 'Programme',
-		approach: 'Arbeitsweise',
-		association: 'Verein',
+		home: 'Start',
 		projects: 'Projekte',
 		language: 'Sprache'
 	},
@@ -141,8 +139,5 @@ export const de = {
 		empty: 'Zurzeit sind keine Projekte veröffentlicht.',
 		note: 'Diese Liste wird beim Bau der Website von GitHub gelesen.',
 		all: 'Alle Repositories auf GitHub'
-	},
-	footer: {
-		top: 'Nach oben'
 	}
 };

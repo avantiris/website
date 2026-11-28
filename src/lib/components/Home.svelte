@@ -20,7 +20,7 @@
 
 <Header {lang} {t} />
 
-<main id="top">
+<main>
 	<Hero name={site.name} slogan={t.slogan} />
 
 	<Epochs t={t.epochs} />

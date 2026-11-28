@@ -22,9 +22,7 @@ export const en: Messages = {
 	},
 	slogan: 'Think tank for AI and the future of society',
 	nav: {
-		programmes: 'Programmes',
-		approach: 'Approach',
-		association: 'Association',
+		home: 'Home',
 		projects: 'Projects',
 		language: 'Language'
 	},
@@ -137,8 +135,5 @@ export const en: Messages = {
 		empty: 'No projects are published at the moment.',
 		note: 'This list is read from GitHub when the website is built.',
 		all: 'All repositories on GitHub'
-	},
-	footer: {
-		top: 'Back to top'
 	}
 };

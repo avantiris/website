@@ -20,7 +20,6 @@
 			<span>Verein {site.name}</span>
 			<a href={href(lang, 'projects')} class="transition-colors hover:text-white">{t.nav.projects}</a>
 			<a href={asset(site.statutes)} class="transition-colors hover:text-white">{t.association.statutes}</a>
-			<a href="#top" class="transition-colors hover:text-white md:ml-auto">{t.footer.top} ↑</a>
 		</div>
 	</div>
 </footer>

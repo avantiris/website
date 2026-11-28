@@ -22,7 +22,7 @@
 
 <Header {lang} {t} page="projects" />
 
-<main id="top">
+<main>
 	<section class="relative overflow-hidden">
 		<div class="spotlight absolute inset-0" aria-hidden="true"></div>
 		<div class="page relative pt-40 pb-28 text-center md:pt-56 md:pb-40">

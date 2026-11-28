@@ -7,10 +7,6 @@
 
 	let { lang, t, page = 'home' }: { lang: Locale; t: Messages; page?: Page } = $props();
 
-	// The sections live on the home page: there the links only scroll,
-	// from any other page they lead back to it first.
-	let home = $derived(page === 'home' ? '' : href(lang).replace(/\/?$/, '/'));
-
 	// Remembers a language picked here, so that the bare address "/" leads
 	// to it next time. Private windows may refuse to store anything.
 	function remember(locale: Locale) {
@@ -31,17 +27,20 @@
 		</a>
 
 		<nav class="label flex items-center gap-5 md:gap-8">
-			<a href="{home}#programme" class="hidden transition-colors hover:text-white md:block">{t.nav.programmes}</a>
-			<a href="{home}#arbeitsweise" class="hidden transition-colors hover:text-white md:block">{t.nav.approach}</a>
-			<a href="{home}#verein" class="hidden transition-colors hover:text-white md:block">{t.nav.association}</a>
-			<!-- The only link to another page, so it stays visible on phones too. -->
-			<a
-				href={href(lang, 'projects')}
-				aria-current={page === 'projects' ? 'page' : undefined}
-				class={page === 'projects' ? 'text-white' : 'transition-colors hover:text-white'}
-			>
-				{t.nav.projects}
-			</a>
+			<!-- One link per page, none that scroll within a page. -->
+			{#each ['home', 'projects'] as const as target (target)}
+				<a
+					href={href(lang, target)}
+					aria-current={page === target ? 'page' : undefined}
+					class={[
+						page === target ? 'text-white' : 'transition-colors hover:text-white',
+						// On phones the logo is the way home; there is no room for both.
+						target === 'home' && 'hidden md:block'
+					]}
+				>
+					{t.nav[target]}
+				</a>
+			{/each}
 
 			<span class="flex gap-3" aria-label={t.nav.language}>
 				{#each locales as locale (locale)}

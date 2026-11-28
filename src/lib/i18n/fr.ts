@@ -25,9 +25,7 @@ export const fr: Messages = {
 	},
 	slogan: 'Think tank pour l’IA et l’avenir de la société',
 	nav: {
-		programmes: 'Programmes',
-		approach: 'Méthode',
-		association: 'Association',
+		home: 'Accueil',
 		projects: 'Projets',
 		language: 'Langue'
 	},
@@ -144,8 +142,5 @@ export const fr: Messages = {
 		empty: 'Aucun projet n’est publié pour le moment.',
 		note: 'Cette liste est lue sur GitHub lors de la construction du site.',
 		all: 'Tous les dépôts sur GitHub'
-	},
-	footer: {
-		top: 'Haut de page'
 	}
 };
