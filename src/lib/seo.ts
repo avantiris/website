@@ -14,7 +14,7 @@ export function absoluteAsset(file: string) {
 }
 
 // Full address of a language version, always with a slash at the end
-// (the pages are written as /en/index.html).
+// (the pages are written as /de/index.html).
 export function absoluteUrl(locale: Locale, page: Page = 'home') {
 	const path = pathFor(locale, page);
 	return site.url + (path.endsWith('/') ? path : `${path}/`);

@@ -1,7 +1,7 @@
 # Avantiris
 
 Website of the Avantiris association, a think tank for AI and the future of society.
-Static SvelteKit site with Tailwind CSS, in German (`/`) and English (`/en/`).
+Static SvelteKit site with Tailwind CSS, in German (`/de/`), English (`/en/`) and French (`/fr/`); `/` forwards to the visitor's language.
 
 ```sh
 nix develop        # optional: provides node and typst

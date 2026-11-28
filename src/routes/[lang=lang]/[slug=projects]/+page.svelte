@@ -5,4 +5,4 @@
 	let { data }: PageProps = $props();
 </script>
 
-<Projects lang="en" projects={data.projects} />
+<Projects lang={data.lang} projects={data.projects} />
