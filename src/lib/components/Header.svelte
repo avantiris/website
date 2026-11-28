@@ -3,6 +3,7 @@
 	import { locales, pathFor, type Locale, type Messages } from '#lib/i18n/index.ts';
 	import { site } from '#lib/site.ts';
 	import Logo from './Logo.svelte';
+	import Wordmark from './Wordmark.svelte';
 
 	let { lang, t }: { lang: Locale; t: Messages } = $props();
 </script>
@@ -12,7 +13,7 @@
 	<div class="page flex h-16 items-center justify-between">
 		<a href={resolve(pathFor(lang))} class="flex items-center gap-3" aria-label={site.name}>
 			<Logo class="h-6" />
-			<span class="text-sm font-semibold tracking-[0.25em] uppercase">{site.name}</span>
+			<span class="text-base"><Wordmark name={site.name} /></span>
 		</a>
 
 		<nav class="label flex items-center gap-8">

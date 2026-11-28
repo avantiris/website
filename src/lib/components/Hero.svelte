@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Logo from './Logo.svelte';
+	import Wordmark from './Wordmark.svelte';
 
 	/*
 	 * The opening screen: the mark, the name and one line – nothing else.
@@ -17,7 +18,7 @@
 	</div>
 
 	<h1 class="enter relative mt-10 md:mt-14" style:--i={1}>
-		<span class="name silver">{name}</span>
+		<span class="name silver"><Wordmark {name} /></span>
 	</h1>
 
 	<p class="enter relative mt-8 max-w-md text-lg text-balance text-neutral-400 md:max-w-xl md:text-2xl" style:--i={2}>
@@ -45,13 +46,8 @@
 	 */
 	.name {
 		display: inline-block;
-		font-size: clamp(2.5rem, 10.5vw, 9rem);
-		font-weight: 600;
+		font-size: clamp(3rem, 12.5vw, 10.5rem);
 		line-height: 1;
-		letter-spacing: 0.12em;
-		/* The spacing also sits after the last letter; this re-centres the word. */
-		text-indent: 0.12em;
-		text-transform: uppercase;
 		background-image: linear-gradient(
 			100deg,
 			#a1a1a6 0%,
